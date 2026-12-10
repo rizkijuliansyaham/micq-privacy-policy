@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Kebijakan Privasi — MicQ</title>
+  <style>
+    :root { --bg:#ffffff; --fg:#1a1a1a; --muted:#5c5c5c; --accent:#be123c; --border:#e2e2e2; --card:#faf7f8; --maxw:820px; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#141213; --fg:#eae8e9; --muted:#a09a9c; --accent:#fb7185; --border:#2d2a2b; --card:#1d1a1b; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65; font-size:16px;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+    .wrap { max-width:var(--maxw); margin:0 auto; padding:32px 20px 72px; }
+    header { border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:8px; }
+    h1 { font-size:1.7rem; margin:0 0 4px; }
+    h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
+    .muted { color:var(--muted); font-size:.9rem; }
+    a { color:var(--accent); }
+    ul { padding-left:22px; } li { margin:6px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px 18px; margin:14px 0; }
+    .lang-toggle { display:inline-flex; border:1px solid var(--border); border-radius:999px; overflow:hidden; margin-top:14px; }
+    .lang-toggle button { border:0; background:transparent; color:var(--muted); padding:6px 16px; font-size:.9rem; cursor:pointer; }
+    .lang-toggle button.active { background:var(--accent); color:#fff; }
+    [data-lang] { display:none; } [data-lang].show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 data-lang="id" class="show">Kebijakan Privasi — MicQ</h1>
+    <h1 data-lang="en">Privacy Policy — MicQ</h1>
+    <div class="muted show" data-lang="id">com.devq.micq_microphone_stream_audio · Terakhir diperbarui: 25 November 2026</div>
+    <div class="muted" data-lang="en">com.devq.micq_microphone_stream_audio · Last updated: November 25, 2026</div>
+    <div class="lang-toggle">
+      <button id="btn-id" class="active" onclick="setLang('id')">Indonesia</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <section data-lang="id" class="show">
+    <h2>Ringkasan</h2>
+    <div class="card">
+      MicQ merekam suara dan memutarnya kembali secara langsung (mode Stream) <strong>sepenuhnya di perangkat kamu</strong>.
+      Audio dari mikrofon <strong>tidak pernah diunggah</strong> ke server kami maupun pihak ketiga.
+    </div>
+
+    <h2>1. Izin Mikrofon (RECORD_AUDIO)</h2>
+    <ul>
+      <li>Dipakai hanya saat kamu menekan <em>Rekam</em> atau menyalakan <em>Stream</em>.</li>
+      <li>Suara diproses secara lokal (efek, noise gate) lalu diputar ke headphone dan/atau disimpan sebagai file WAV di penyimpanan privat aplikasi.</li>
+      <li>Selama mikrofon aktif, Android menampilkan notifikasi sesi dengan tombol <em>Stop</em> (foreground service bertipe mikrofon).</li>
+    </ul>
+
+    <h2>2. File Rekaman</h2>
+    <ul>
+      <li>Disimpan di folder privat aplikasi dan hanya bisa diakses oleh MicQ.</li>
+      <li>File hanya keluar dari perangkat bila <strong>kamu sendiri</strong> memilih <em>Bagikan</em>.</li>
+      <li>Menghapus rekaman atau meng-uninstall aplikasi akan menghapus file secara permanen.</li>
+    </ul>
+
+    <h2>3. Data yang Dikumpulkan Layanan Pihak Ketiga</h2>
+    <ul>
+      <li><strong>Google AdMob</strong> — menayangkan iklan; dapat memakai ID iklan perangkat, alamat IP, dan data interaksi iklan. Persetujuan diatur lewat formulir UMP (<em>Privacy Options</em> di Pengaturan).</li>
+      <li><strong>Firebase Analytics</strong> — event pembukaan aplikasi dan info perangkat umum (model, versi OS, versi app) untuk statistik anonim.</li>
+      <li><strong>Firebase Remote Config &amp; Cloud Messaging</strong> — cek versi minimum aplikasi dan notifikasi informasi/pembaruan.</li>
+      <li><strong>Google Play</strong> — In-App Update dan In-App Review.</li>
+    </ul>
+    <p>Iklan layar penuh ditahan selama rekaman/Stream berjalan agar audio iklan tidak ikut terekam.</p>
+
+    <h2>4. Anak-anak</h2>
+    <p>MicQ tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan data pribadi anak.</p>
+
+    <h2>5. Kontak</h2>
+    <p>Pertanyaan tentang privasi: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+  </section>
+
+  <section data-lang="en">
+    <h2>Summary</h2>
+    <div class="card">
+      MicQ records your voice and plays it back live (Stream mode) <strong>entirely on your device</strong>.
+      Microphone audio is <strong>never uploaded</strong> to our servers or to third parties.
+    </div>
+
+    <h2>1. Microphone Permission (RECORD_AUDIO)</h2>
+    <ul>
+      <li>Used only while you tap <em>Record</em> or turn on <em>Stream</em>.</li>
+      <li>Audio is processed locally (effects, noise gate), then played to your headphones and/or saved as a WAV file in the app's private storage.</li>
+      <li>While the microphone is active, Android shows a session notification with a <em>Stop</em> button (microphone foreground service).</li>
+    </ul>
+
+    <h2>2. Recording Files</h2>
+    <ul>
+      <li>Stored in the app's private folder and accessible only by MicQ.</li>
+      <li>Files leave your device only when <strong>you</strong> choose <em>Share</em>.</li>
+      <li>Deleting a recording or uninstalling the app permanently removes the files.</li>
+    </ul>
+
+    <h2>3. Data Collected by Third-Party Services</h2>
+    <ul>
+      <li><strong>Google AdMob</strong> — serves ads; may use the device advertising ID, IP address and ad interaction data. Consent is managed through the UMP form (<em>Privacy Options</em> in Settings).</li>
+      <li><strong>Firebase Analytics</strong> — app-open events and general device info (model, OS version, app version) for anonymous statistics.</li>
+      <li><strong>Firebase Remote Config &amp; Cloud Messaging</strong> — minimum app version check and informational/update notifications.</li>
+      <li><strong>Google Play</strong> — In-App Update and In-App Review.</li>
+    </ul>
+    <p>Full-screen ads are held back while recording/Stream is running so ad audio is never captured.</p>
+
+    <h2>4. Children</h2>
+    <p>MicQ is not directed at children under 13 and does not knowingly collect personal data from children.</p>
+
+    <h2>5. Contact</h2>
+    <p>Privacy questions: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+  </section>
+</div>
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = l === 'en'
+      ? 'Privacy Policy — MicQ'
+      : 'Kebijakan Privasi — MicQ';
+    document.querySelectorAll('[data-lang]').forEach(function (s) {
+      s.classList.toggle('show', s.getAttribute('data-lang') === l);
+    });
+    document.getElementById('btn-id').classList.toggle('active', l === 'id');
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+    document.documentElement.lang = l;
+  }
+  if ((navigator.language || '').toLowerCase().indexOf('id') !== 0) setLang('en');
+</script>
+</body>
+</html>
